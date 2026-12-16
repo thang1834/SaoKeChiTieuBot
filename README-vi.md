@@ -1,3 +1,5 @@
+[English](README.md) | **Tiếng Việt**
+
 # 💰 Sao Kê Chi Tiêu Bot
 
 ![Status](https://img.shields.io/badge/Status-Active-success)

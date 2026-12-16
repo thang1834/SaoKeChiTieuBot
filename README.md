@@ -1,3 +1,5 @@
+**English** | [Tiếng Việt](README-vi.md)
+
 # SaoKeChiTieuBot — Personal Finance on Telegram
 
 A serverless, multi-user Telegram bot for personal finance tracking — income, expenses, budgets, savings goals, debt, and reports — powered by **Google Apps Script** and **Google Sheets**. Free to run, each user keeps their data in their own Sheet.
