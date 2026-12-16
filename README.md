@@ -54,4 +54,4 @@ Full walkthrough: [`SELF_HOSTING.md`](SELF_HOSTING.md).
 
 ## License
 
-MIT — free to use and modify. <!-- TODO: README claims MIT but there is no LICENSE file in the repo; add one so GitHub detects it -->
+MIT — see [`LICENSE`](LICENSE).
