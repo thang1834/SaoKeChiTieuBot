@@ -56,4 +56,4 @@ Full walkthrough: [`SELF_HOSTING.md`](SELF_HOSTING.md).
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE).
+MITNC-1.0 (source-available, not OSI-approved; earlier releases keep old license) - see LICENSE.
